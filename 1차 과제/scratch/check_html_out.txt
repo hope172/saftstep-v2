@@ -1,0 +1,40 @@
+22: st.markdown("""
+837: st.markdown('<h1 style="color:#f8fafc; font-size:1.5rem; font-weight:800; display:flex; align-items:center; gap:8px;">🛡️ SafeStep <span style="font-size:0.8rem; background-color:#ef4444; padding:2px 6px; border-radius:4px; font-weight:900;">v3</span></h1>', unsafe_allow_html=True)
+838: st.markdown("---")
+841: st.markdown("### 👤 프로필 불러오기 (Preset)")
+873: st.markdown("---")
+876: st.markdown("### 📍 출발지 선택")
+888: st.markdown("---")
+891: st.markdown("### 🚧 실시간 재난 시뮬레이터")
+915: st.markdown("---")
+918: st.markdown("### 📊 실시간 수용도 자동 시뮬레이션")
+923: st.markdown('<span style="background-color:#1e3a8a; color:#93c5fd; padding:4px 8px; border-radius:12px; font-size:0.75rem; font-weight:bold; display:inline-block; border:1px solid #3b82f6;">● Gemini Live Connected</span>', unsafe_allow_html=True)
+925: st.markdown('<span style="background-color:#7f1d1d; color:#fca5a5; padding:4px 8px; border-radius:12px; font-size:0.75rem; font-weight:bold; display:inline-block; border:1px solid #ef4444;">● 데모 모드 (LLM 미연결)</span>', unsafe_allow_html=True)
+961: st.markdown('<div class="disclaimer-banner">🚨 본 서비스는 시뮬레이션 프로토타입입니다. 실제 긴급 상황은 즉시 119에 신고하세요.</div>', unsafe_allow_html=True)
+968: st.markdown("""
+986: st.markdown(f'<h2 style="margin:0; font-weight:900; color:#ef4444; font-size:1.5rem; letter-spacing:-0.5px;">🚨 {preset["badgeText"]}</h2>', unsafe_allow_html=True)
+987: st.markdown(f'<p style="margin:2px 0 16px 0; color:#94a3b8; font-size:0.9rem;">{preset["mainTitle"]}</p>', unsafe_allow_html=True)
+1006: st.markdown('<h3 style="font-weight:800; color:#f8fafc; font-size:1.1rem; margin-top:20px; margin-bottom:12px;">📍 현재 출발 위치 선택 (Select Start Location)</h3>', unsafe_allow_html=True)
+1075: st.markdown('<h3 style="font-weight:800; color:#f8fafc; font-size:1.1rem; margin-bottom:12px;">🏆 추천 대피소 TOP 3</h3>', unsafe_allow_html=True)
+1170: st.markdown(card_html, unsafe_allow_html=True)
+1185: st.markdown('<h3 style="font-weight:800; color:#f8fafc; font-size:1.1rem; margin-bottom:12px;">🗺️ 실시간 대피 동선 지도</h3>', unsafe_allow_html=True)
+1199: st.markdown("""
+1212: st.markdown("---")
+1219: st.markdown("### 💡 국민재난안전포털 대피 수칙")
+1222: st.markdown(f"- {g}")
+1266: st.markdown("### 🗺️ 대피 경로 상세 안내")
+1270: st.markdown(f"**⏱️ 예상 대피 시간: 약 {minutes}분 ({speed_label})**")
+1271: st.markdown(f"**출발지:** {LOCATIONS[st.session_state.user_location_key]['name']}")
+1272: st.markdown(f"**상세 경로:** {route_data.get('instructions')}")
+1284: st.markdown("---")
+1285: st.markdown("### 💬 SafeStep Disaster Decision Companion")
+1290: st.markdown("안전하고 정확한 대피소 배정을 위해 대피 대상자의 정보를 탭해 주십시오.")
+1334: st.markdown(f'<div class="chat-bubble {chat_align}">{m["content"]}</div>', unsafe_allow_html=True)
+1337: st.markdown(f'<div class="chat-bubble bot">{curr_step["botMsg"]}</div>', unsafe_allow_html=True)
+1358: # Display Chat Feed using native st.chat_message
+1361: with st.chat_message(role):
+1362: st.markdown(m["content"])
+1369: with st.chat_message("user"):
+1370: st.markdown(user_chat_input)
+1425: with st.chat_message("assistant"):
+1426: st.markdown(reply)
